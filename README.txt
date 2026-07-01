@@ -1,0 +1,1 @@
+Import database/task_management.sql into phpMyAdmin. Copy folder to xampp/htdocs. Start Apache/MySQL. Open http://localhost/TaskManagement/login.php Login: admin/admin123

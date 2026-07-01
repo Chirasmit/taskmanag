@@ -1,0 +1,1 @@
+<?php include 'db.php';mysqli_query($conn,"DELETE FROM task WHERE task_id=".(int)$_GET['id']);header('Location: dashboard.php');?>

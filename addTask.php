@@ -1,0 +1,1 @@
+<?php include 'db.php';mysqli_query($conn,"INSERT INTO task(employee,title,status) VALUES('$_POST[employee]','$_POST[title]','$_POST[status]')");header('Location: dashboard.php');?>

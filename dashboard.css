@@ -1,0 +1,183 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#eef4ff,#f5ecff);
+    min-height:100vh;
+    padding:40px;
+}
+
+/* Heading */
+h2{
+    background:linear-gradient(90deg,#2575fc,#6a11cb);
+    color:white;
+    padding:20px 30px;
+    border-radius:15px;
+    margin-bottom:35px;
+    font-size:36px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+/* Form Card */
+form{
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-bottom:35px;
+}
+
+form input,
+form select{
+    flex:1;
+    min-width:220px;
+    padding:14px 18px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+    transition:.3s;
+}
+
+form input:focus,
+form select:focus{
+    outline:none;
+    border-color:#6a11cb;
+    box-shadow:0 0 10px rgba(106,17,203,.2);
+}
+
+/* Add Button */
+form button{
+    padding:14px 35px;
+    background:linear-gradient(90deg,#2575fc,#6a11cb);
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+    font-weight:bold;
+}
+
+form button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+/* Table Card */
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+table th{
+    background:linear-gradient(90deg,#2575fc,#6a11cb);
+    color:white;
+    padding:18px;
+    font-size:18px;
+}
+
+table td{
+    padding:16px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+}
+
+table tr:nth-child(even){
+    background:#f9f9ff;
+}
+
+table tr:hover{
+    background:#eef4ff;
+    transition:.3s;
+}
+
+/* Delete Button */
+table a{
+    background:#ff4d6d;
+    color:white;
+    text-decoration:none;
+    padding:8px 18px;
+    border-radius:8px;
+    font-weight:600;
+    transition:.3s;
+}
+
+table a:hover{
+    background:#d90429;
+}
+
+/* Logout Button */
+body>a{
+    display:inline-block;
+    margin-top:30px;
+    background:linear-gradient(90deg,#ff416c,#ff4b2b);
+    color:white;
+    text-decoration:none;
+    padding:14px 30px;
+    border-radius:10px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+body>a:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+/* Status Colors */
+.status-pending{
+    color:#ff9800;
+    font-weight:bold;
+}
+
+.status-progress{
+    color:#1565c0;
+    font-weight:bold;
+}
+
+.status-completed{
+    color:#2e7d32;
+    font-weight:bold;
+}
+
+/* Responsive */
+@media(max-width:900px){
+
+    body{
+        padding:20px;
+    }
+
+    form{
+        flex-direction:column;
+    }
+
+    form input,
+    form select,
+    form button{
+        width:100%;
+    }
+
+    h2{
+        font-size:28px;
+        text-align:center;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+    }
+}
